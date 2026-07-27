@@ -274,7 +274,7 @@ export default function Dashboard({ initialProjects, user }) {
       <main className="max-w-7xl mx-auto px-4 md:px-8 mt-10">
         <div className="grid grid-cols-1 lg:grid-cols-[40%_57%] gap-10">
           {/* Create/Edit Form Container */}
-          <section className="sticky top-28 bg-bgVariant/30 backdrop-blur-lg border border-white/10 p-6 md:p-8 rounded-3xl h-fit shadow-xl transition-all duration-300 hover:border-primary/20 pt-10">
+          <section className="lg:sticky top-28 bg-bgVariant/30 backdrop-blur-lg border border-white/10 p-6 md:p-8 rounded-3xl h-fit shadow-xl transition-all duration-300 hover:border-primary/20 pt-10">
             <h2 className="text-2xl font-bold mb-6 text-white flex items-center gap-2">
               <FiPlus className={editingId ? "rotate-45 transition-transform" : ""} />
               {editingId ? "Edit Project" : "Add New Project"}
