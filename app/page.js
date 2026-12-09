@@ -9,6 +9,7 @@ import ContactPage from "./ContactPage/page";
 import HomePage from "./HomePage/page";
 import ProjectsPage from "./ProjectsPage/page";
 import ServicesPage from "./ServicesPage/page";
+import PricesPage from "./PricesPage/page";
 import SkillsPage from "./SkillsPage/page";
 
 export default function Home() {
@@ -20,6 +21,7 @@ export default function Home() {
       <AboutPage />
       <SkillsPage />
       <ServicesPage />
+      <PricesPage />
       <ProjectsPage />
       <ContactPage />
       <Footer />
