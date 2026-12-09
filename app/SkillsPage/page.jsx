@@ -11,7 +11,7 @@ async function SkillsPage() {
 
   return (
     <section className='skills' id='skills'>
-      <TopSection desc='What Skills I Have' title='My Expreience' />
+      <TopSection desc='What Skills I Have' title='Skills' />
       <div className="wrapper grid grid-cols-2 lg:grid-cols-4 gap-x-1.75 md:gap-x-3 xl:gap-x-5">
         {
           skillsData.map((s) => (

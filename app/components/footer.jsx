@@ -10,6 +10,7 @@ function Footer() {
         <li><a href="#about" className='text-bgColor hover:text-white'>About</a></li>
         <li><a href="#skills" className='text-bgColor hover:text-white'>Skills</a></li>
         <li><a href="#services" className='text-bgColor hover:text-white'>Services</a></li>
+        <li><a href="#prices" className='text-bgColor hover:text-white'>Prices</a></li>
         <li><a href="#projects" className='text-bgColor hover:text-white'>Projects</a></li>
         <li><a href="#contact" className='text-bgColor hover:text-white'>Contact</a></li>
       </ul>
