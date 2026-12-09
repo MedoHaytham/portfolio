@@ -27,8 +27,8 @@ const contactData = [
     id: 3,
     icon: <FaWhatsapp className="text-[2rem] mb-2" />,
     title: "WhatsApp",
-    info: "01116339830",
-    link: "https://api.whatsapp.com/send?phone=201116339830",
+    info: "+20 111 633 9830",
+    link: "https://wa.me/201116339830",
   },
 ];
 
@@ -97,6 +97,26 @@ function ContactPage() {
   return (
     <section className="contact" id="contact">
       <TopSection title={"Contact Me"} desc={"Get In Touch"} />
+      <div className="wrapper mb-12">
+        <div className="card items-start text-start">
+          <h4 className="mb-4 text-[15px] md:text-[17px]">
+            Tell me four things and I will reply with a plan and a price within 12 hours, Cairo time:
+          </h4>
+          <ol className="list-decimal ml-6 text-light text-[14px] flex flex-col gap-2">
+            <li>What the app does, in one sentence.</li>
+            <li>What is ready: design, content, or nothing yet.</li>
+            <li>Your deadline.</li>
+            <li>Your budget range.</li>
+          </ol>
+          <p className="mt-5 text-[14px]">
+            <a href="mailto:mohamedhaytham20039@gmail.com">mohamedhaytham20039@gmail.com</a>
+            <span className="text-light"> · </span>
+            <a href="https://wa.me/201116339830" target="_blank" rel="noopener noreferrer">WhatsApp +20 111 633 9830</a>
+            <span className="text-light"> · </span>
+            <a href="https://github.com/MedoHaytham" target="_blank" rel="noopener noreferrer">github.com/MedoHaytham</a>
+          </p>
+        </div>
+      </div>
       <div className="wrapper w-[90%] md:w-[60%] grid grid-cols-1 lg:grid-cols-[30%_58%] gap-8 lg:gap-[12%]">
         <div className="contact-options flex flex-col gap-[1.2rem]">
           {contactData.map((c) => (
